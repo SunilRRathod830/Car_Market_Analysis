@@ -104,10 +104,9 @@ The model is evaluated using:
 
 The final model achieved the following results on the test data:
 
-- **MAE:** 1.3682
-- **RMSE:** 3.3563
-- **R² Score:** 0.5629
-
+- **MAE:** 1.3578
+- **RMSE:** 3.2692
+- **R² Score:** 0.5853
 These metrics are used to assess the prediction accuracy and overall performance of the Random Forest Regression model.
 
 ## Key Results and Insights
